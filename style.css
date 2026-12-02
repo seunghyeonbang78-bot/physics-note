@@ -26,3 +26,20 @@
 
 .casefig{max-width:460px;margin:16px auto;padding:12px 18px;border:1px solid #c6d8d4;border-radius:12px;background:#f6faf9;color:#173a3d}.casefig figcaption{font-size:12px;font-weight:700;margin-bottom:8px}.casefig svg{display:block;max-height:185px;width:100%;font:11px system-ui}.casefig table{width:100%;border-collapse:collapse;text-align:center}.casefig th,.casefig td{padding:4px;border-bottom:1px solid #c4d2ce}.readstrip{display:flex;gap:9px}.readstrip div{flex:1;border-left:2px solid #2190ad;padding-left:8px}.readstrip small,.readstrip b{display:block}.case-machine svg{max-height:95px}.exam-sheet .casefig{max-width:330px;margin:8px auto}
 .pulley-shortcut{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:16px 0;padding:12px 18px;background:#e4f1ee;border-radius:10px}.pulley-shortcut strong{margin-right:auto}
+/* Continuous workbook notes */
+.tabs{flex-wrap:wrap;gap:7px}.tabs button{white-space:normal;text-align:left;font-size:12px}
+.notebook-layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:32px;align-items:start}
+.notebook-index{position:sticky;top:95px;display:flex;flex-direction:column;gap:9px;padding:20px 14px;background:#eef2e9;border-radius:12px;max-height:78vh;overflow:auto}
+.notebook-index a{color:#486153;text-decoration:none;font-size:13px;line-height:1.5}.notebook-index a:hover{text-decoration:underline}.notebook-index button{margin-top:9px}
+.notebook{background:#fffef9;padding:25px 38px;border:1px solid #e0e5d9;border-radius:16px;max-width:900px}
+.notebook-cover{display:flex;align-items:center;gap:25px;border-bottom:1px solid #dfe5d9;padding-bottom:20px}.notebook-cover svg{width:45%;flex-shrink:0}.notebook-cover p{font-size:14px;color:#62705c;line-height:1.8}
+.note-entry{scroll-margin-top:110px;padding:24px 0 28px;border-bottom:1px solid #e4e7dc}.note-entry h2{font-size:21px;margin:0 0 14px}.note-entry p{line-height:1.95;font-size:15px;margin:14px 0}.note-entry .formula{font-size:16px;line-height:1.9;overflow-wrap:anywhere}.note-key mark{background:#fff0a9;color:#24362b;padding:3px 5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.note-example{color:#426250}.note-check{font-size:12px;color:#687961}.note-entry img{display:block;max-width:100%;max-height:250px;object-fit:contain;margin:15px auto}.source-note{font-size:12px;line-height:1.8;padding-top:25px;color:#67745f}.apparatus svg{max-width:350px;display:block;margin:auto}.unit-card>svg{height:135px;width:100%}.graphs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:850px){.notebook-layout{grid-template-columns:1fr}.notebook-index{position:static;max-height:none;display:flex;flex-direction:row;flex-wrap:wrap;gap:12px}.notebook-index a{font-size:12px}.notebook-index b{width:100%}.notebook{padding:20px}.graphs{grid-template-columns:1fr}.tabs button{flex:1 1 130px}.notebook-cover{gap:12px}.notebook-cover p{font-size:12px}}
+@media print{.notebook-index,.note-check{display:none}.notebook-layout{display:block}.notebook{border:0}.note-entry{break-inside:avoid}}
+/* Real typeset equations, kept separate from explanatory prose. */
+.lesson-equations{margin:20px 0;padding:12px 18px;background:#eef6f1;border-left:3px solid #287564;border-radius:5px;display:grid;gap:4px;min-width:0}
+.equation-line{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:12px 2px;scrollbar-width:thin}
+.equation-line math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1.32rem;color:#153d34;margin:0;width:max-content;max-width:none;text-align:left}
+.note-entry sub{font-size:.76em;line-height:0;vertical-align:sub}.note-entry{min-width:0}
+@media(max-width:600px){.lesson-equations{padding:10px 12px}.equation-line math{font-size:1.15rem}.equation-line{padding:12px 0}}
+@media print{.equation-line{overflow:visible}.equation-line math{font-size:16pt}.lesson-equations{break-inside:avoid}}
